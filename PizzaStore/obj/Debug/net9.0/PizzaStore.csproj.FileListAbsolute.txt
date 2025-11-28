@@ -1,0 +1,7 @@
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.csproj.AssemblyReference.cache
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.AssemblyInfoInputs.cache
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.AssemblyInfo.cs
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.csproj.CoreCompileInputs.cache
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Beam\Documents\4th year\EAD\Labs\lab2\PizzaStore\obj\Debug\net9.0\PizzaStore.MvcApplicationPartsAssemblyInfo.cache
